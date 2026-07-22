@@ -1,0 +1,9 @@
+# Configuration for Flutter's official localization generator (`flutter gen-l10n`).
+# Source .arb files live in lib/l10n; the generated Dart is written into the
+# project (not a synthetic package) so it imports like normal code.
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+output-dir: lib/core/localization/generated
+nullable-getter: false

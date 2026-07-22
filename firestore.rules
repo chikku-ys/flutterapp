@@ -1,0 +1,35 @@
+rules_version = '2';
+
+// Cloud Firestore security rules.
+// Principle: deny by default; grant the narrowest access needed.
+// These are enforced server-side by Firebase regardless of client code.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Each user may read/write only their own profile document.
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId);
+      allow update: if isOwner(userId);
+      allow delete: if false; // account deletion is handled via backend/admin.
+
+      // Sub-collections owned by the user (e.g. /users/{uid}/items/{id}).
+      match /{document=**} {
+        allow read, write: if isOwner(userId);
+      }
+    }
+
+    // Everything not explicitly matched above is denied.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

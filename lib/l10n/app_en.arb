@@ -1,0 +1,68 @@
+{
+  "@@locale": "en",
+  "appTitle": "FlutterApp",
+  "@appTitle": {
+    "description": "The application name shown as the window/app title"
+  },
+  "home": "Home",
+  "settings": "Settings",
+  "welcomeMessage": "Welcome to your enterprise Flutter app",
+  "@welcomeMessage": {
+    "description": "Greeting shown on the home screen"
+  },
+  "deviceLabel": "Current layout: {device}",
+  "@deviceLabel": {
+    "description": "Shows the detected responsive size class",
+    "placeholders": {
+      "device": { "type": "String" }
+    }
+  },
+  "goToSettings": "Open settings",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "systemDefault": "System default",
+  "retry": "Retry",
+  "somethingWentWrong": "Something went wrong",
+  "noInternet": "No internet connection",
+
+  "loginTitle": "Welcome back",
+  "loginSubtitle": "Sign in to continue",
+  "registerTitle": "Create your account",
+  "registerSubtitle": "Sign up to get started",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm password",
+  "fullName": "Full name",
+  "signIn": "Sign in",
+  "signUp": "Sign up",
+  "logIn": "Log in",
+  "logOut": "Log out",
+  "continueWithGoogle": "Continue with Google",
+  "orDivider": "OR",
+  "forgotPasswordQ": "Forgot password?",
+  "forgotPasswordTitle": "Reset your password",
+  "forgotPasswordSubtitle": "Enter your email and we'll send you a reset link.",
+  "sendResetLink": "Send reset link",
+  "resetLinkSent": "If an account exists for {email}, a reset link has been sent.",
+  "@resetLinkSent": {
+    "placeholders": { "email": { "type": "String" } }
+  },
+  "noAccountRegister": "Don't have an account? Sign up",
+  "haveAccountLogin": "Already have an account? Sign in",
+  "verifyEmailTitle": "Verify your email",
+  "verifyEmailBody": "We sent a verification link to {email}. Open it, then tap Continue.",
+  "@verifyEmailBody": {
+    "placeholders": { "email": { "type": "String" } }
+  },
+  "resendVerification": "Resend email",
+  "iHaveVerified": "I've verified — continue",
+  "verificationResent": "Verification email sent",
+  "notVerifiedYet": "Email not verified yet. Please check your inbox.",
+  "signedInAs": "Signed in as {email}",
+  "@signedInAs": {
+    "placeholders": { "email": { "type": "String" } }
+  }
+}
